@@ -1,0 +1,17 @@
+{
+	"compilerOptions": {
+		"outDir": "./build", // Specifies the output directory
+		"target": "es2017",
+		"module": "nodenext",
+		"moduleResolution": "nodenext",
+		"strict": true,
+		"esModuleInterop": true,
+		"skipLibCheck": true,
+		"forceConsistentCasingInFileNames": true
+	},
+	"include": [
+		"cli.ts",
+		"logic/*",
+		"constants/*"
+	] // Specifies the source files to include
+}

@@ -1,0 +1,1 @@
+export type statusStates = 'received' | 'completed' | 'processing' | 'Fail' | 'Pending' | 'Skipped' | 'error' | 'file retrieved';

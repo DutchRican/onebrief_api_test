@@ -1,0 +1,23 @@
+{
+  "name": "onebrief-cli-consumer",
+  "version": "1.0.0",
+  "description": "Test output for server",
+  "main": "index.js",
+  "type": "module",
+  "bin": {
+    "onebrief-cli": "./cli/index.js"
+  },
+  "scripts": {
+    "start": "tsx cli.ts",
+    "build": "tsc",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@types/node": "^24.10.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}
